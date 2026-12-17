@@ -22,3 +22,4 @@ pypdf
 pandas
 numpy
 requests
+python-docx
