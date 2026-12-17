@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-API_URL = os.getenv("API_BASE_URL", "http://127.0.0.1:8000")
+API_URL = os.getenv("API_BASE_URL", "https://insureflow-ai-gmpj.onrender.com")
 
 st.set_page_config(
     page_title="KnowledgeHub",
