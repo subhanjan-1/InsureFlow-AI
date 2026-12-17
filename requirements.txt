@@ -17,3 +17,4 @@ uvicorn
 langgraph-checkpoint-sqlite
 streamlit
 requests
+google-api-core
