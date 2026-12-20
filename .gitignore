@@ -3,5 +3,11 @@
 __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
-storage/
+storage/chroma_db/
+storage/checkpoints/
+storage/reviews/
+storage/auth/
 *.pyc
+logs/
+artifacts/
+data/synthetic_db/*.sqlite

@@ -4,3 +4,18 @@ python -m streamlit run frontend/app.py
 python -m uvicorn knowledgehub.api.main:app --reload
 python -m streamlit run .\frontend\updated_app.py
 
+.\.venv\Scripts\Activate.ps1
+
+.\.venv\Scripts\python.exe scripts/migrate_claims_to_sqlite.py
+.\.venv\Scripts\python.exe scripts/migrate_users_to_sqlite.py
+.\.venv\Scripts\python.exe scripts/ingest_all.py
+$env:PYTHONPATH = "src"
+python -m pytest tests/ -v
+
+
+$env:PYTHONPATH = "src;."
+.\.venv\Scripts\python.exe -m streamlit run frontend/app.py
+
+
+ $env:PYTHONPATH = "src;."
+.\.venv\Scripts\python.exe -m uvicorn knowledgehub.api.main:app  --host 127.0.0.1 --port 8000
