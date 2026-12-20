@@ -10,4 +10,4 @@ storage/auth/
 *.pyc
 logs/
 artifacts/
-data/synthetic_db/*.sqlite
+
