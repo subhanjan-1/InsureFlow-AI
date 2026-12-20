@@ -3,6 +3,7 @@
 import requests
 import streamlit as st
 from dotenv import load_dotenv
+import os
 
 
 load_dotenv()
