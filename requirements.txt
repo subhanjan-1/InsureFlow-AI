@@ -8,7 +8,6 @@ python-multipart
 langchain-core
 langchain-text-splitters
 langchain-google-genai
-<<<<<<< HEAD
 langchain-groq
 google-api-core
 chromadb
@@ -30,7 +29,6 @@ streamlit
 requests
 deepeval==4.3.7
 bert-score==0.3.13
-=======
 langgraph
 langgraph-checkpoint
 langgraph-checkpoint-sqlite
@@ -46,4 +44,3 @@ pandas
 numpy
 requests
 python-docx
->>>>>>> 726de98cc1a6b24c6374d60199f410719e403da8
