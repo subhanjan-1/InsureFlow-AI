@@ -15,7 +15,7 @@ load_dotenv()
 API_URL = os.getenv("API_BASE_URL", "https://insureflow-ai-i4q4.onrender.com")
 
 st.set_page_config(
-    page_title="KnowledgeHub",
+    page_title="Insureflow-AI",
     page_icon="📋",
     layout="wide",
 )
@@ -387,7 +387,7 @@ def api_stream(endpoint, payload=None, show_tokens=False):
 
 
 def login():
-    st.markdown('<div class="hero"><small class="eyebrow">KnowledgeHub · Claims workspace</small><h1>Welcome back</h1><p>Sign in to submit, assess, or review claims.</p></div>', unsafe_allow_html=True)
+    st.markdown('<div class="hero"><small class="eyebrow">Insureflow-AI · Claims workspace</small><h1>Welcome back</h1><p>Sign in to submit, assess, or review claims.</p></div>', unsafe_allow_html=True)
     left, right = st.columns([1, 1], gap="large")
     with right:
         with st.container(border=True):
@@ -961,7 +961,7 @@ def main():
 
     role = st.session_state["role"]
 
-    st.sidebar.title("☀️ KnowledgeHub")
+    st.sidebar.title("☀️ Insureflow-AI")
     st.sidebar.caption("Claims workspace")
     st.sidebar.divider()
 
